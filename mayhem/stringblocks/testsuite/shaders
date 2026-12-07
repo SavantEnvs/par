@@ -1,0 +1,8 @@
+prefix common my_shader--- prefix
+#version 330
+--- common
+uniform vec4 color;
+--- my_shader
+void main() { gl_FragColor = color; }
+--- my_shader
+// replaced

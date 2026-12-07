@@ -1,0 +1,9 @@
+project: savantenvs/par
+target: sprune
+cmds:
+  - cmd: /mayhem/build/fuzz_sprune
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sprune/testsuite

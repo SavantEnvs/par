@@ -1,0 +1,1 @@
+sx 2 sy 2 shape tube rx 15 call r rule r sx 0.9 tz 1 shape connect call r
